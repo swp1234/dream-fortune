@@ -110,7 +110,7 @@
     "faq3Q": "入力した夢の内容や記録は外部サーバーに送信されますか？",
     "faq3A": "一切送信されません。すべての検索や日記データはお使いの端末のlocalStorage内に100%安全に保持されます。",
     "reviewDate": "監修・編集：2026年11月",
-    "reviewTeam": "DopaBrain 夢分析心理学シリーズ"
+    "reviewTeam": "DopaBrain 編集"
   },
   "dynamic": {
     "aiTitle": "{keyword} 象徴の深層解釈",

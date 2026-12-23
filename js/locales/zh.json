@@ -110,7 +110,7 @@
     "faq3Q": "我输入的梦境描述或日记会上传服务器吗？",
     "faq3A": "绝不。所有梦境关键词解析与日记记录完全保存在本地浏览器中，绝不收集或上传个人数据。",
     "reviewDate": "学术与编辑审阅：2026年11月",
-    "reviewTeam": "DopaBrain 释梦心理学系列"
+    "reviewTeam": "DopaBrain 编辑"
   },
   "dynamic": {
     "aiTitle": "{keyword} 象征深度解析",

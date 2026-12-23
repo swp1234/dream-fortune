@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dream-fortune-v4-viral1';
+const CACHE_NAME = 'dream-fortune-v5-viral1';
 const urlsToCache = [
   './',
   './index.html',
